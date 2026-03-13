@@ -1,5 +1,4 @@
--- Caso 2: Negocio de Comercio Electrónico
--- [Tu Nombre]
+-- Caso 2: Negocio de Comercio ElectrÃ³nico
 
 use master
 go
@@ -12,9 +11,9 @@ go
 use BD_Ecommerce
 go
 
--- ======================================================
+
 -- 1. TABLAS MAESTRAS
--- ======================================================
+
 
 if OBJECT_ID('TCategoria') is not null drop table TCategoria
 go
@@ -112,9 +111,9 @@ create table TOpinion
 )
 go
 
--- ======================================================
+
 -- 2. INGRESO DE DATOS (Formato solicitado)
--- ======================================================
+
 
 insert into TCategoria values('Telefonos','Smartphones y mas')
 insert into TCategoria values('Laptops','Equipos portatiles')
@@ -203,7 +202,7 @@ select * from TItemPedido
 insert into TOpinion values(5,'Excelente calidad','2026-03-10',1)
 insert into TOpinion values(4,'Muy rapido','2026-03-11',2)
 insert into TOpinion values(5,'Lo mejor','2026-03-11',3)
-insert into TOpinion values(3,'Caja dañada','2026-03-12',4)
+insert into TOpinion values(3,'Caja daÃ±ada','2026-03-12',4)
 insert into TOpinion values(5,'Audio top','2026-03-12',5)
 insert into TOpinion values(4,'Cumple','2026-03-13',6)
 insert into TOpinion values(2,'No me gusto','2026-03-13',7)
